@@ -5,6 +5,10 @@ packages:
     - intel-oneapi-mpi@2021.17
   intel-oneapi-mpi:
     buildable: false
+    environment:
+      set:
+        I_MPI_ADAPTIVE_PROGRESS: '0'
+        I_MPI_COLL_DIRECT: '0'
     externals:
     - spec: intel-oneapi-mpi@2021.17
       prefix: /apps/spack-managed-x86_64_v3-v1.0/intel-oneapi-compilers-2025.3.1/intel-oneapi-mpi-2021.17.1-yin2cansthgf7jsldji6psbjkxqmrz3n
